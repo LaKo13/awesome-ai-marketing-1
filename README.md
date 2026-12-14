@@ -63,6 +63,10 @@ Curated by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instan
 - [Ahrefs](https://ahrefs.com) - Backlinks, keywords and competitor research. Now tracks brand mentions in AI answers too.
 - [Semrush](https://www.semrush.com) - The all-rounder for SEO and paid search research.
 - [Schema.org](https://schema.org) - Structured data helps both search engines and AI assistants understand your pages.
+- [OpenAI crawler docs](https://developers.openai.com/api/docs/bots) - Which OpenAI bot does what. Block GPTBot if you like, but allow OAI-SearchBot or you can't be cited in ChatGPT search.
+- [Anthropic crawler docs](https://support.claude.com/en/articles/8896518) - The same split for Claude: ClaudeBot trains, Claude-SearchBot indexes for search, Claude-User fetches when someone asks.
+- [llms.txt](https://llmstxt.org) - A proposed Markdown file that points AI tools to your most useful pages. Cheap to add, not yet a ranking factor anywhere.
+- [ai-search-visibility](https://github.com/rahulsharmamat/ai-search-visibility) - My own open-source CLI: checks 21 AI crawlers against your robots.txt and tracks how often AI answers mention you vs competitors.
 
 ## Analytics and measurement
 
